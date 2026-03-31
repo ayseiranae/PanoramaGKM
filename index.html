@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Gedung Kreativitas Mahasiswa Fakultas Ilmu Komputer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum/build/pannellum.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/pannellum/build/pannellum.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+        }
+        #panorama {
+            width: 100vw;
+            height: 100vh;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="panorama"></div>
+
+    <script>
+        pannellum.viewer('panorama', {
+            "default": {
+                "firstScene": "depan",
+                "sceneFadeDuration": 1000
+            },
+
+            "scenes": {
+                "depan": {
+                    "title": "Depan Gedung",
+                    "panorama": "images/depan.jpeg",
+                    "hotSpots": [
+                        {
+                            "pitch": 0,
+                            "yaw": 0,
+                            "type": "scene",
+                            "text": "Ke Lantai 1",
+                            "sceneId": "lantai_1a"
+                        }
+                    ]
+                },
+
+                "lantai_1a": {
+                    "title": "Lantai 1",
+                    "panorama": "images/lantai_1a.jpeg",
+                    "hotSpots": [
+                        {
+                            "pitch": 0,
+                            "yaw": 0,
+                            "text": "Ke Tangga",
+                            "type": "scene",
+                            "sceneId": "lantai_1b"
+                        },
+                        {
+                            "pitch": 0,
+                            "yaw": 180,
+                            "text": "Ke Depan",
+                            "type": "scene",
+                            "sceneId": "depan"
+                        }
+                    ]
+                },
+
+                "lantai_1b": {
+                    "title": "Tangga Lantai 1",
+                    "panorama": "images/lantai_1b.jpeg",
+                    "hotSpots": [
+                        {
+                            "pitch": 0,
+                            "yaw": 180,
+                            "text": "Naik ke Lantai 2",
+                            "type": "scene",
+                            "sceneId": "lantai_2"
+                        },
+                        {
+                            "pitch": 0,
+                            "yaw": 0,
+                            "text": "Ke Lantai 1",
+                            "type": "scene",
+                            "sceneId": "lantai_1a"
+                        }
+                    ]
+                },
+
+                "lantai_2": {
+                    "title": "Lantai 2",
+                    "panorama": "images/lantai_2.jpeg",
+                    "hotSpots": [
+                        {
+                            "pitch": 0,
+                            "yaw": 180,
+                            "text": "Naik ke Lantai 3",
+                            "type": "scene",
+                            "sceneId": "lantai_3"
+                        },
+                        {
+                            "pitch": 0,
+                            "yaw": 0,
+                            "text": "Turun ke Lantai 1",
+                            "type": "scene",
+                            "sceneId": "lantai_1b"
+                        }
+                    ]
+                },
+
+                "lantai_3": {
+                    "title": "Lantai 3",
+                    "panorama": "images/lantai_3.jpeg",
+                    "hotSpots": [
+                        {
+                            "pitch": 0,
+                            "yaw": 180,
+                            "text": "Naik ke Lantai 4",
+                            "type": "scene",
+                            "sceneId": "lantai_4"
+                        },
+                        {
+                            "pitch": 0,
+                            "yaw": 0,
+                            "text": "Turun ke Lantai 2",
+                            "type": "scene",
+                            "sceneId": "lantai_2"
+                        }
+                    ]
+                },
+
+                "lantai_4": {
+                    "title": "Lantai 4",
+                    "panorama": "images/lantai_4.jpeg",
+                    "hotSpots": [
+                        {
+                            "pitch": 0,
+                            "yaw": 180,
+                            "text": "Turun ke Lantai 3",
+                            "type": "scene",
+                            "sceneId": "lantai_3"
+                        }
+                    ]
+                }
+            }
+        });
+    </script>
+</body>
+</html>
